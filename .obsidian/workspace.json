@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "写报告的一些注意.md",
+                "file": "未命名.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "写报告的一些注意"
+              "title": "未命名"
             }
           },
           {
@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -233,20 +233,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e183921d4b7d413c",
+  "active": "d2d7ce36b7daaf95",
   "lastOpenFiles": [
     "个人体会.md",
     "未命名.md",
-    "审稿",
-    "写报告的一些注意.md",
+    "agent经验/Benchmark生成与经验评测/总结.md",
     "agent经验/Benchmark生成与经验评测/TRACE.md",
+    "写报告的一些注意.md",
+    "审稿",
     "agent经验/Benchmark生成与经验评测/TaskCraft.md",
     "agent经验/Benchmark生成与经验评测/EvoAgentBench.md",
     "agent经验/Terminal-Bench_调研（2026.10.30）.md",
     "agent经验/agent经验基本情况.md",
     "agent经验/AdaMEM_论文阅读笔记.md",
     "agent经验/TRAD.md",
-    "agent经验/Benchmark生成与经验评测/总结.md",
     "agent经验/Benchmark生成与经验评测.zip",
     "agent经验/Benchmark生成与经验评测/AutoPlay.md",
     "basleline结果分析/long_bench.md",
