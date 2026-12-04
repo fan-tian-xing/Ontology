@@ -222,7 +222,7 @@ move kettle 1 to cabinet 2
 
 
 
-怎么评估构建的benchmark对不对
+怎么评估构建的benchmark对不对（多模型交叉验证）
 跨任务（领域）的迁移程度。
 
 构建benchmark评估别人方法对经验利用的迁移能力。
