@@ -233,4 +233,5 @@ move kettle 1 to cabinet 2
 
 为什么研究系统
 第二点问题方法对齐
-
+怎么评估构建的benchmark对不对（设计维度）
+过程性指标（大表）
