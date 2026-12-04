@@ -232,3 +232,5 @@ move kettle 1 to cabinet 2
 
 
 为什么研究系统
+第二点问题方法对齐
+
