@@ -228,3 +228,7 @@ move kettle 1 to cabinet 2
 
 构建benchmark评估别人方法对经验利用的迁移能力。
 看起来不太相关，但是可复用相似经验的benchmark。
+
+
+
+为什么研究系统
