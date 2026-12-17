@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "agent经验/Benchmark生成与经验评测/总结.md",
+                "file": "毕业设计/三个问题及方法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "总结"
+              "title": "三个问题及方法"
             }
           }
         ],
@@ -221,10 +221,10 @@
   },
   "active": "d2d7ce36b7daaf95",
   "lastOpenFiles": [
+    "agent经验/Benchmark生成与经验评测/总结.md",
     "agent经验/Benchmark生成与经验评测/TRACE.md",
     "agent经验/Benchmark生成与经验评测/评估指标研究（论文理解）.md",
     "agent经验/Benchmark生成与经验评测/EvoAgentBench.md",
-    "agent经验/Benchmark生成与经验评测/总结.md",
     "agent经验/Benchmark生成与经验评测/TaskCraft.md",
     "agent经验/AdaMEM_论文阅读笔记.md",
     "未命名.md",
