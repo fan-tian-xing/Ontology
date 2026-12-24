@@ -15,7 +15,10 @@
               "state": {
                 "file": "basleline结果分析/short_bench.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "short_bench"
@@ -69,12 +72,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名 1.md",
+                "file": "agent经验/Benchmark生成与经验评测/评估指标研究（论文理解）.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "未命名 1"
+              "title": "评估指标研究（论文理解）"
             }
           }
         ],
@@ -249,11 +255,11 @@
   },
   "active": "a5fa19ad50f88b17",
   "lastOpenFiles": [
-    "未命名.md",
+    "agent经验/Benchmark生成与经验评测/总结.md",
     "未命名 1.md",
+    "未命名.md",
     "未命名 2.md",
     "agent经验/Benchmark生成与经验评测/评估指标研究（论文理解）.md",
-    "agent经验/Benchmark生成与经验评测/总结.md",
     "毕业设计/三个问题及方法.md",
     "写报告的一些注意.md",
     "agent经验/Benchmark生成与经验评测/TRACE.md",
